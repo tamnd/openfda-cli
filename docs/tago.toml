@@ -1,0 +1,10 @@
+title       = "openfda"
+baseURL     = "https://openfda-cli.tamnd.com/"
+description = "A command line for openfda."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/openfda-cli"
